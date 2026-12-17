@@ -10,13 +10,9 @@ This project investigates workload-aware adaptive index management for MongoDB i
 
 \## 2. Research Objectives
 
-\- Analyse MongoDB query workloads.
-
-\- Identify frequently accessed fields.
-
-\- Recommend suitable indexes.
-
-\- Compare query performance.
+\1) To design and implement a MongoDB-based inventory management system with appropriate database collections and indexing configurations
+\2) To develop a workload-aware adaptive index management approach that recommends suitable indexes based on changing inventory query patterns
+\3) To evaluate and compare the performance of adaptive index management against static indexing and a baseline without additional secondary indexes using query latency, throughput, write performance and index storage consumption
 
 
 
