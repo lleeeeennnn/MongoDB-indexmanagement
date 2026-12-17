@@ -1,0 +1,1400 @@
+[{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fed0"
+  },
+  "supplierID": "S001",
+  "supplierName": "TechWorld Distribution",
+  "email": "techworld@mail.com",
+  "phone": "03-10000001",
+  "address": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fed1"
+  },
+  "supplierID": "S002",
+  "supplierName": "Digital Solutions Sdn Bhd",
+  "email": "digital@mail.com",
+  "phone": "03-10000002",
+  "address": {
+    "city": "Petaling Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fed2"
+  },
+  "supplierID": "S003",
+  "supplierName": "Global Electronics",
+  "email": "global@mail.com",
+  "phone": "03-10000003",
+  "address": {
+    "city": "Shah Alam",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fed3"
+  },
+  "supplierID": "S004",
+  "supplierName": "SmartTech Supplies",
+  "email": "smarttech@mail.com",
+  "phone": "03-10000004",
+  "address": {
+    "city": "Subang Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fed4"
+  },
+  "supplierID": "S005",
+  "supplierName": "Future Technology Trading",
+  "email": "future@mail.com",
+  "phone": "03-10000005",
+  "address": {
+    "city": "Johor Bahru",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fed5"
+  },
+  "supplierID": "S006",
+  "supplierName": "Mega Computer Supplies",
+  "email": "mega@mail.com",
+  "phone": "03-10000006",
+  "address": {
+    "city": "Penang",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fed6"
+  },
+  "supplierID": "S007",
+  "supplierName": "Prime Digital Resources",
+  "email": "prime@mail.com",
+  "phone": "03-10000007",
+  "address": {
+    "city": "Ipoh",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fed7"
+  },
+  "supplierID": "S008",
+  "supplierName": "NextGen Electronics",
+  "email": "nextgen@mail.com",
+  "phone": "03-10000008",
+  "address": {
+    "city": "Melaka",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fed8"
+  },
+  "supplierID": "S009",
+  "supplierName": "Vision Tech Distribution",
+  "email": "vision@mail.com",
+  "phone": "03-10000009",
+  "address": {
+    "city": "Kota Kinabalu",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fed9"
+  },
+  "supplierID": "S010",
+  "supplierName": "Elite Technology Sdn Bhd",
+  "email": "elite@mail.com",
+  "phone": "03-10000010",
+  "address": {
+    "city": "Kuching",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334feda"
+  },
+  "supplierID": "S011",
+  "supplierName": "TechWorld Distribution",
+  "email": "techworld@mail.com",
+  "phone": "03-10000011",
+  "address": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fedb"
+  },
+  "supplierID": "S012",
+  "supplierName": "Digital Solutions Sdn Bhd",
+  "email": "digital@mail.com",
+  "phone": "03-10000012",
+  "address": {
+    "city": "Petaling Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fedc"
+  },
+  "supplierID": "S013",
+  "supplierName": "Global Electronics",
+  "email": "global@mail.com",
+  "phone": "03-10000013",
+  "address": {
+    "city": "Shah Alam",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fedd"
+  },
+  "supplierID": "S014",
+  "supplierName": "SmartTech Supplies",
+  "email": "smarttech@mail.com",
+  "phone": "03-10000014",
+  "address": {
+    "city": "Subang Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fede"
+  },
+  "supplierID": "S015",
+  "supplierName": "Future Technology Trading",
+  "email": "future@mail.com",
+  "phone": "03-10000015",
+  "address": {
+    "city": "Johor Bahru",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fedf"
+  },
+  "supplierID": "S016",
+  "supplierName": "Mega Computer Supplies",
+  "email": "mega@mail.com",
+  "phone": "03-10000016",
+  "address": {
+    "city": "Penang",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fee0"
+  },
+  "supplierID": "S017",
+  "supplierName": "Prime Digital Resources",
+  "email": "prime@mail.com",
+  "phone": "03-10000017",
+  "address": {
+    "city": "Ipoh",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fee1"
+  },
+  "supplierID": "S018",
+  "supplierName": "NextGen Electronics",
+  "email": "nextgen@mail.com",
+  "phone": "03-10000018",
+  "address": {
+    "city": "Melaka",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fee2"
+  },
+  "supplierID": "S019",
+  "supplierName": "Vision Tech Distribution",
+  "email": "vision@mail.com",
+  "phone": "03-10000019",
+  "address": {
+    "city": "Kota Kinabalu",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fee3"
+  },
+  "supplierID": "S020",
+  "supplierName": "Elite Technology Sdn Bhd",
+  "email": "elite@mail.com",
+  "phone": "03-10000020",
+  "address": {
+    "city": "Kuching",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fee4"
+  },
+  "supplierID": "S021",
+  "supplierName": "TechWorld Distribution",
+  "email": "techworld@mail.com",
+  "phone": "03-10000021",
+  "address": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fee5"
+  },
+  "supplierID": "S022",
+  "supplierName": "Digital Solutions Sdn Bhd",
+  "email": "digital@mail.com",
+  "phone": "03-10000022",
+  "address": {
+    "city": "Petaling Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fee6"
+  },
+  "supplierID": "S023",
+  "supplierName": "Global Electronics",
+  "email": "global@mail.com",
+  "phone": "03-10000023",
+  "address": {
+    "city": "Shah Alam",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fee7"
+  },
+  "supplierID": "S024",
+  "supplierName": "SmartTech Supplies",
+  "email": "smarttech@mail.com",
+  "phone": "03-10000024",
+  "address": {
+    "city": "Subang Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fee8"
+  },
+  "supplierID": "S025",
+  "supplierName": "Future Technology Trading",
+  "email": "future@mail.com",
+  "phone": "03-10000025",
+  "address": {
+    "city": "Johor Bahru",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fee9"
+  },
+  "supplierID": "S026",
+  "supplierName": "Mega Computer Supplies",
+  "email": "mega@mail.com",
+  "phone": "03-10000026",
+  "address": {
+    "city": "Penang",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334feea"
+  },
+  "supplierID": "S027",
+  "supplierName": "Prime Digital Resources",
+  "email": "prime@mail.com",
+  "phone": "03-10000027",
+  "address": {
+    "city": "Ipoh",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334feeb"
+  },
+  "supplierID": "S028",
+  "supplierName": "NextGen Electronics",
+  "email": "nextgen@mail.com",
+  "phone": "03-10000028",
+  "address": {
+    "city": "Melaka",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334feec"
+  },
+  "supplierID": "S029",
+  "supplierName": "Vision Tech Distribution",
+  "email": "vision@mail.com",
+  "phone": "03-10000029",
+  "address": {
+    "city": "Kota Kinabalu",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334feed"
+  },
+  "supplierID": "S030",
+  "supplierName": "Elite Technology Sdn Bhd",
+  "email": "elite@mail.com",
+  "phone": "03-10000030",
+  "address": {
+    "city": "Kuching",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334feee"
+  },
+  "supplierID": "S031",
+  "supplierName": "TechWorld Distribution",
+  "email": "techworld@mail.com",
+  "phone": "03-10000031",
+  "address": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334feef"
+  },
+  "supplierID": "S032",
+  "supplierName": "Digital Solutions Sdn Bhd",
+  "email": "digital@mail.com",
+  "phone": "03-10000032",
+  "address": {
+    "city": "Petaling Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fef0"
+  },
+  "supplierID": "S033",
+  "supplierName": "Global Electronics",
+  "email": "global@mail.com",
+  "phone": "03-10000033",
+  "address": {
+    "city": "Shah Alam",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fef1"
+  },
+  "supplierID": "S034",
+  "supplierName": "SmartTech Supplies",
+  "email": "smarttech@mail.com",
+  "phone": "03-10000034",
+  "address": {
+    "city": "Subang Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fef2"
+  },
+  "supplierID": "S035",
+  "supplierName": "Future Technology Trading",
+  "email": "future@mail.com",
+  "phone": "03-10000035",
+  "address": {
+    "city": "Johor Bahru",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fef3"
+  },
+  "supplierID": "S036",
+  "supplierName": "Mega Computer Supplies",
+  "email": "mega@mail.com",
+  "phone": "03-10000036",
+  "address": {
+    "city": "Penang",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fef4"
+  },
+  "supplierID": "S037",
+  "supplierName": "Prime Digital Resources",
+  "email": "prime@mail.com",
+  "phone": "03-10000037",
+  "address": {
+    "city": "Ipoh",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fef5"
+  },
+  "supplierID": "S038",
+  "supplierName": "NextGen Electronics",
+  "email": "nextgen@mail.com",
+  "phone": "03-10000038",
+  "address": {
+    "city": "Melaka",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fef6"
+  },
+  "supplierID": "S039",
+  "supplierName": "Vision Tech Distribution",
+  "email": "vision@mail.com",
+  "phone": "03-10000039",
+  "address": {
+    "city": "Kota Kinabalu",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fef7"
+  },
+  "supplierID": "S040",
+  "supplierName": "Elite Technology Sdn Bhd",
+  "email": "elite@mail.com",
+  "phone": "03-10000040",
+  "address": {
+    "city": "Kuching",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fef8"
+  },
+  "supplierID": "S041",
+  "supplierName": "TechWorld Distribution",
+  "email": "techworld@mail.com",
+  "phone": "03-10000041",
+  "address": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fef9"
+  },
+  "supplierID": "S042",
+  "supplierName": "Digital Solutions Sdn Bhd",
+  "email": "digital@mail.com",
+  "phone": "03-10000042",
+  "address": {
+    "city": "Petaling Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fefa"
+  },
+  "supplierID": "S043",
+  "supplierName": "Global Electronics",
+  "email": "global@mail.com",
+  "phone": "03-10000043",
+  "address": {
+    "city": "Shah Alam",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fefb"
+  },
+  "supplierID": "S044",
+  "supplierName": "SmartTech Supplies",
+  "email": "smarttech@mail.com",
+  "phone": "03-10000044",
+  "address": {
+    "city": "Subang Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fefc"
+  },
+  "supplierID": "S045",
+  "supplierName": "Future Technology Trading",
+  "email": "future@mail.com",
+  "phone": "03-10000045",
+  "address": {
+    "city": "Johor Bahru",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fefd"
+  },
+  "supplierID": "S046",
+  "supplierName": "Mega Computer Supplies",
+  "email": "mega@mail.com",
+  "phone": "03-10000046",
+  "address": {
+    "city": "Penang",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334fefe"
+  },
+  "supplierID": "S047",
+  "supplierName": "Prime Digital Resources",
+  "email": "prime@mail.com",
+  "phone": "03-10000047",
+  "address": {
+    "city": "Ipoh",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334feff"
+  },
+  "supplierID": "S048",
+  "supplierName": "NextGen Electronics",
+  "email": "nextgen@mail.com",
+  "phone": "03-10000048",
+  "address": {
+    "city": "Melaka",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff00"
+  },
+  "supplierID": "S049",
+  "supplierName": "Vision Tech Distribution",
+  "email": "vision@mail.com",
+  "phone": "03-10000049",
+  "address": {
+    "city": "Kota Kinabalu",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff01"
+  },
+  "supplierID": "S050",
+  "supplierName": "Elite Technology Sdn Bhd",
+  "email": "elite@mail.com",
+  "phone": "03-10000050",
+  "address": {
+    "city": "Kuching",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff02"
+  },
+  "supplierID": "S051",
+  "supplierName": "TechWorld Distribution",
+  "email": "techworld@mail.com",
+  "phone": "03-10000051",
+  "address": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff03"
+  },
+  "supplierID": "S052",
+  "supplierName": "Digital Solutions Sdn Bhd",
+  "email": "digital@mail.com",
+  "phone": "03-10000052",
+  "address": {
+    "city": "Petaling Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff04"
+  },
+  "supplierID": "S053",
+  "supplierName": "Global Electronics",
+  "email": "global@mail.com",
+  "phone": "03-10000053",
+  "address": {
+    "city": "Shah Alam",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff05"
+  },
+  "supplierID": "S054",
+  "supplierName": "SmartTech Supplies",
+  "email": "smarttech@mail.com",
+  "phone": "03-10000054",
+  "address": {
+    "city": "Subang Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff06"
+  },
+  "supplierID": "S055",
+  "supplierName": "Future Technology Trading",
+  "email": "future@mail.com",
+  "phone": "03-10000055",
+  "address": {
+    "city": "Johor Bahru",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff07"
+  },
+  "supplierID": "S056",
+  "supplierName": "Mega Computer Supplies",
+  "email": "mega@mail.com",
+  "phone": "03-10000056",
+  "address": {
+    "city": "Penang",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff08"
+  },
+  "supplierID": "S057",
+  "supplierName": "Prime Digital Resources",
+  "email": "prime@mail.com",
+  "phone": "03-10000057",
+  "address": {
+    "city": "Ipoh",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff09"
+  },
+  "supplierID": "S058",
+  "supplierName": "NextGen Electronics",
+  "email": "nextgen@mail.com",
+  "phone": "03-10000058",
+  "address": {
+    "city": "Melaka",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff0a"
+  },
+  "supplierID": "S059",
+  "supplierName": "Vision Tech Distribution",
+  "email": "vision@mail.com",
+  "phone": "03-10000059",
+  "address": {
+    "city": "Kota Kinabalu",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff0b"
+  },
+  "supplierID": "S060",
+  "supplierName": "Elite Technology Sdn Bhd",
+  "email": "elite@mail.com",
+  "phone": "03-10000060",
+  "address": {
+    "city": "Kuching",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff0c"
+  },
+  "supplierID": "S061",
+  "supplierName": "TechWorld Distribution",
+  "email": "techworld@mail.com",
+  "phone": "03-10000061",
+  "address": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff0d"
+  },
+  "supplierID": "S062",
+  "supplierName": "Digital Solutions Sdn Bhd",
+  "email": "digital@mail.com",
+  "phone": "03-10000062",
+  "address": {
+    "city": "Petaling Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff0e"
+  },
+  "supplierID": "S063",
+  "supplierName": "Global Electronics",
+  "email": "global@mail.com",
+  "phone": "03-10000063",
+  "address": {
+    "city": "Shah Alam",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff0f"
+  },
+  "supplierID": "S064",
+  "supplierName": "SmartTech Supplies",
+  "email": "smarttech@mail.com",
+  "phone": "03-10000064",
+  "address": {
+    "city": "Subang Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff10"
+  },
+  "supplierID": "S065",
+  "supplierName": "Future Technology Trading",
+  "email": "future@mail.com",
+  "phone": "03-10000065",
+  "address": {
+    "city": "Johor Bahru",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff11"
+  },
+  "supplierID": "S066",
+  "supplierName": "Mega Computer Supplies",
+  "email": "mega@mail.com",
+  "phone": "03-10000066",
+  "address": {
+    "city": "Penang",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff12"
+  },
+  "supplierID": "S067",
+  "supplierName": "Prime Digital Resources",
+  "email": "prime@mail.com",
+  "phone": "03-10000067",
+  "address": {
+    "city": "Ipoh",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff13"
+  },
+  "supplierID": "S068",
+  "supplierName": "NextGen Electronics",
+  "email": "nextgen@mail.com",
+  "phone": "03-10000068",
+  "address": {
+    "city": "Melaka",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff14"
+  },
+  "supplierID": "S069",
+  "supplierName": "Vision Tech Distribution",
+  "email": "vision@mail.com",
+  "phone": "03-10000069",
+  "address": {
+    "city": "Kota Kinabalu",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff15"
+  },
+  "supplierID": "S070",
+  "supplierName": "Elite Technology Sdn Bhd",
+  "email": "elite@mail.com",
+  "phone": "03-10000070",
+  "address": {
+    "city": "Kuching",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff16"
+  },
+  "supplierID": "S071",
+  "supplierName": "TechWorld Distribution",
+  "email": "techworld@mail.com",
+  "phone": "03-10000071",
+  "address": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff17"
+  },
+  "supplierID": "S072",
+  "supplierName": "Digital Solutions Sdn Bhd",
+  "email": "digital@mail.com",
+  "phone": "03-10000072",
+  "address": {
+    "city": "Petaling Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff18"
+  },
+  "supplierID": "S073",
+  "supplierName": "Global Electronics",
+  "email": "global@mail.com",
+  "phone": "03-10000073",
+  "address": {
+    "city": "Shah Alam",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff19"
+  },
+  "supplierID": "S074",
+  "supplierName": "SmartTech Supplies",
+  "email": "smarttech@mail.com",
+  "phone": "03-10000074",
+  "address": {
+    "city": "Subang Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff1a"
+  },
+  "supplierID": "S075",
+  "supplierName": "Future Technology Trading",
+  "email": "future@mail.com",
+  "phone": "03-10000075",
+  "address": {
+    "city": "Johor Bahru",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff1b"
+  },
+  "supplierID": "S076",
+  "supplierName": "Mega Computer Supplies",
+  "email": "mega@mail.com",
+  "phone": "03-10000076",
+  "address": {
+    "city": "Penang",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff1c"
+  },
+  "supplierID": "S077",
+  "supplierName": "Prime Digital Resources",
+  "email": "prime@mail.com",
+  "phone": "03-10000077",
+  "address": {
+    "city": "Ipoh",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff1d"
+  },
+  "supplierID": "S078",
+  "supplierName": "NextGen Electronics",
+  "email": "nextgen@mail.com",
+  "phone": "03-10000078",
+  "address": {
+    "city": "Melaka",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff1e"
+  },
+  "supplierID": "S079",
+  "supplierName": "Vision Tech Distribution",
+  "email": "vision@mail.com",
+  "phone": "03-10000079",
+  "address": {
+    "city": "Kota Kinabalu",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff1f"
+  },
+  "supplierID": "S080",
+  "supplierName": "Elite Technology Sdn Bhd",
+  "email": "elite@mail.com",
+  "phone": "03-10000080",
+  "address": {
+    "city": "Kuching",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff20"
+  },
+  "supplierID": "S081",
+  "supplierName": "TechWorld Distribution",
+  "email": "techworld@mail.com",
+  "phone": "03-10000081",
+  "address": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff21"
+  },
+  "supplierID": "S082",
+  "supplierName": "Digital Solutions Sdn Bhd",
+  "email": "digital@mail.com",
+  "phone": "03-10000082",
+  "address": {
+    "city": "Petaling Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff22"
+  },
+  "supplierID": "S083",
+  "supplierName": "Global Electronics",
+  "email": "global@mail.com",
+  "phone": "03-10000083",
+  "address": {
+    "city": "Shah Alam",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff23"
+  },
+  "supplierID": "S084",
+  "supplierName": "SmartTech Supplies",
+  "email": "smarttech@mail.com",
+  "phone": "03-10000084",
+  "address": {
+    "city": "Subang Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff24"
+  },
+  "supplierID": "S085",
+  "supplierName": "Future Technology Trading",
+  "email": "future@mail.com",
+  "phone": "03-10000085",
+  "address": {
+    "city": "Johor Bahru",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff25"
+  },
+  "supplierID": "S086",
+  "supplierName": "Mega Computer Supplies",
+  "email": "mega@mail.com",
+  "phone": "03-10000086",
+  "address": {
+    "city": "Penang",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff26"
+  },
+  "supplierID": "S087",
+  "supplierName": "Prime Digital Resources",
+  "email": "prime@mail.com",
+  "phone": "03-10000087",
+  "address": {
+    "city": "Ipoh",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff27"
+  },
+  "supplierID": "S088",
+  "supplierName": "NextGen Electronics",
+  "email": "nextgen@mail.com",
+  "phone": "03-10000088",
+  "address": {
+    "city": "Melaka",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff28"
+  },
+  "supplierID": "S089",
+  "supplierName": "Vision Tech Distribution",
+  "email": "vision@mail.com",
+  "phone": "03-10000089",
+  "address": {
+    "city": "Kota Kinabalu",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff29"
+  },
+  "supplierID": "S090",
+  "supplierName": "Elite Technology Sdn Bhd",
+  "email": "elite@mail.com",
+  "phone": "03-10000090",
+  "address": {
+    "city": "Kuching",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff2a"
+  },
+  "supplierID": "S091",
+  "supplierName": "TechWorld Distribution",
+  "email": "techworld@mail.com",
+  "phone": "03-10000091",
+  "address": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff2b"
+  },
+  "supplierID": "S092",
+  "supplierName": "Digital Solutions Sdn Bhd",
+  "email": "digital@mail.com",
+  "phone": "03-10000092",
+  "address": {
+    "city": "Petaling Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff2c"
+  },
+  "supplierID": "S093",
+  "supplierName": "Global Electronics",
+  "email": "global@mail.com",
+  "phone": "03-10000093",
+  "address": {
+    "city": "Shah Alam",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff2d"
+  },
+  "supplierID": "S094",
+  "supplierName": "SmartTech Supplies",
+  "email": "smarttech@mail.com",
+  "phone": "03-10000094",
+  "address": {
+    "city": "Subang Jaya",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff2e"
+  },
+  "supplierID": "S095",
+  "supplierName": "Future Technology Trading",
+  "email": "future@mail.com",
+  "phone": "03-10000095",
+  "address": {
+    "city": "Johor Bahru",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff2f"
+  },
+  "supplierID": "S096",
+  "supplierName": "Mega Computer Supplies",
+  "email": "mega@mail.com",
+  "phone": "03-10000096",
+  "address": {
+    "city": "Penang",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff30"
+  },
+  "supplierID": "S097",
+  "supplierName": "Prime Digital Resources",
+  "email": "prime@mail.com",
+  "phone": "03-10000097",
+  "address": {
+    "city": "Ipoh",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff31"
+  },
+  "supplierID": "S098",
+  "supplierName": "NextGen Electronics",
+  "email": "nextgen@mail.com",
+  "phone": "03-10000098",
+  "address": {
+    "city": "Melaka",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff32"
+  },
+  "supplierID": "S099",
+  "supplierName": "Vision Tech Distribution",
+  "email": "vision@mail.com",
+  "phone": "03-10000099",
+  "address": {
+    "city": "Kota Kinabalu",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b1e0e1c3ceefa20d334ff33"
+  },
+  "supplierID": "S100",
+  "supplierName": "Elite Technology Sdn Bhd",
+  "email": "elite@mail.com",
+  "phone": "03-10000100",
+  "address": {
+    "city": "Kuching",
+    "country": "Malaysia"
+  },
+  "status": "Active"
+}]

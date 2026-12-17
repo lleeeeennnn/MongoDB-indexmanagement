@@ -1,0 +1,80 @@
+[{
+  "_id": {
+    "$oid": "6b1e167fdf13c813874e86de"
+  },
+  "categoryID": "CAT001",
+  "categoryName": "Laptops",
+  "description": "Portable computers for work and study"
+},
+{
+  "_id": {
+    "$oid": "6b1e167fdf13c813874e86df"
+  },
+  "categoryID": "CAT002",
+  "categoryName": "Desktop Computers",
+  "description": "Desktop computer systems and workstations"
+},
+{
+  "_id": {
+    "$oid": "6b1e167fdf13c813874e86e0"
+  },
+  "categoryID": "CAT003",
+  "categoryName": "Smartphones",
+  "description": "Mobile phones and communication devices"
+},
+{
+  "_id": {
+    "$oid": "6b1e167fdf13c813874e86e1"
+  },
+  "categoryID": "CAT004",
+  "categoryName": "Tablets",
+  "description": "Portable touchscreen computing devices"
+},
+{
+  "_id": {
+    "$oid": "6b1e167fdf13c813874e86e2"
+  },
+  "categoryID": "CAT005",
+  "categoryName": "Monitors",
+  "description": "Computer display screens"
+},
+{
+  "_id": {
+    "$oid": "6b1e167fdf13c813874e86e3"
+  },
+  "categoryID": "CAT006",
+  "categoryName": "Printers",
+  "description": "Printing and scanning equipment"
+},
+{
+  "_id": {
+    "$oid": "6b1e167fdf13c813874e86e4"
+  },
+  "categoryID": "CAT007",
+  "categoryName": "Keyboards",
+  "description": "Wired and wireless keyboards"
+},
+{
+  "_id": {
+    "$oid": "6b1e167fdf13c813874e86e5"
+  },
+  "categoryID": "CAT008",
+  "categoryName": "Mice",
+  "description": "Computer pointing devices"
+},
+{
+  "_id": {
+    "$oid": "6b1e167fdf13c813874e86e6"
+  },
+  "categoryID": "CAT009",
+  "categoryName": "Computer Accessories",
+  "description": "Other computer accessories and peripherals"
+},
+{
+  "_id": {
+    "$oid": "6b1e167fdf13c813874e86e7"
+  },
+  "categoryID": "CAT010",
+  "categoryName": "Home Appliances",
+  "description": "Electronic appliances for household use"
+}]
