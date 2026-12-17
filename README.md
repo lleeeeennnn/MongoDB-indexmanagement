@@ -58,5 +58,7 @@ Performance measurements, comparison tables and graphs will be added after exper
 
 \## 7. Team Members
 
-Add the names and contributions of all group members.
+1) Loh Ee Ning (24096901)
+2) Loke You Xin (25121989)
+3) Hee Hui Yu (25049214)
 
