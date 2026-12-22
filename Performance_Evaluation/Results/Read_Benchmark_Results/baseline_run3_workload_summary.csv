@@ -1,0 +1,4 @@
+Mode,Run,Workload,Operations,Average Latency (ms),Median Latency (ms),P95 Latency (ms),Throughput (ops/sec),Total Execution Time (sec),Average Documents Examined,Average Keys Examined
+baseline,3,W1_Product_Focused,300,10.5866,9.888,16.6035,91.2385,3.2881,5000,0
+baseline,3,W2_Sales_Focused,300,8.6865,7.716,14.2421,112.2329,2.673,5000,0
+baseline,3,W3_Inventory_Focused,300,9.7179,9.6372,16.7461,99.5384,3.0139,4293.33,0

@@ -1,0 +1,4 @@
+Mode,Run,Collection,Documents,Collection Size (bytes),Storage Size (bytes),Total Index Size (bytes),Index Details
+baseline,3,Products,5100,1275687,4096,4096,{'_id_': 4096}
+baseline,3,Sales,5100,2093892,4096,4096,{'_id_': 4096}
+baseline,3,StockTransactions,3100,784342,4096,4096,{'_id_': 4096}

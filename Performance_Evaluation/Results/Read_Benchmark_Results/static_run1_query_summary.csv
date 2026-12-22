@@ -1,0 +1,11 @@
+Mode,Run,Workload,Query,Operations,Average Latency (ms),Median Latency (ms),P95 Latency (ms),Average Documents Examined,Average Keys Examined
+static,1,W1_Product_Focused,Q2_Supplier,76,1.6824,1.6513,2.342,50.75,50.75
+static,1,W1_Product_Focused,Q4_Product_ID,46,1.1536,1.1227,1.6274,1,1
+static,1,W1_Product_Focused,Q3_Low_Stock,74,6.0043,5.8096,10.0206,529.18,529.18
+static,1,W1_Product_Focused,Q1_Category,104,6.5668,6.5521,8.9987,630.49,630.49
+static,1,W2_Sales_Focused,Q1_Category,76,6.2196,6.0703,10.099,629.78,629.78
+static,1,W2_Sales_Focused,Q5_Customer_Sales,150,0.9866,0.9849,1.6831,4.35,4.35
+static,1,W2_Sales_Focused,Q4_Product_ID,74,1.0042,0.9713,1.6414,1,1
+static,1,W3_Inventory_Focused,Q2_Supplier,74,1.3599,1.2772,2.5129,49.95,49.95
+static,1,W3_Inventory_Focused,Q3_Low_Stock,120,5.1247,4.7424,9.6242,516.95,516.95
+static,1,W3_Inventory_Focused,Q6_Stock_Transactions,106,1.0564,1.0112,1.6721,1.66,1.66

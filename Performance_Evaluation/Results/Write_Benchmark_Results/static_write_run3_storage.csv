@@ -1,0 +1,4 @@
+Mode,Run,Collection,Documents,Collection Size (bytes),Storage Size (bytes),Total Index Size (bytes),Index Details
+static,3,Products,5100,1275687,4096,221184,"{'_id_': 4096, 'category_1': 45056, 'supplierID_1': 57344, 'quantity_1': 40960, 'productID_1': 73728}"
+static,3,Sales,5100,2093892,4096,69632,"{'_id_': 4096, 'customerID_1': 65536}"
+static,3,StockTransactions,3100,784342,4096,57344,"{'_id_': 4096, 'productID_1': 53248}"

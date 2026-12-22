@@ -1,0 +1,7 @@
+Mode,Run,Collection,Operation,Operations,Average Latency (ms),Median Latency (ms),P95 Latency (ms),Throughput (ops/sec)
+baseline,1,Products,Insert,100,0.4188,0.3749,0.6686,2387.7746
+baseline,1,Products,Update,100,0.6166,0.5743,0.9897,1621.8127
+baseline,1,Sales,Insert,100,0.3498,0.3307,0.5253,2858.6702
+baseline,1,Sales,Update,100,0.495,0.4641,0.76,2020.0551
+baseline,1,StockTransactions,Insert,100,0.3715,0.3312,0.5919,2691.5292
+baseline,1,StockTransactions,Update,100,0.5171,0.4899,0.7351,1933.9666

@@ -1,0 +1,7 @@
+Mode,Run,Collection,Operation,Operations,Average Latency (ms),Median Latency (ms),P95 Latency (ms),Throughput (ops/sec)
+static,1,Products,Insert,100,0.3994,0.3603,0.6133,2503.8434
+static,1,Products,Update,100,0.5485,0.5098,0.8726,1823.1939
+static,1,Sales,Insert,100,0.457,0.3296,0.5648,2188.1359
+static,1,Sales,Update,100,0.53,0.4808,0.8595,1886.9028
+static,1,StockTransactions,Insert,100,0.5592,0.4783,0.6727,1788.2722
+static,1,StockTransactions,Update,100,0.6887,0.6707,0.9071,1451.9562

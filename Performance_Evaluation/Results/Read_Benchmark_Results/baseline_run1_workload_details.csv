@@ -1,0 +1,901 @@
+Mode,Run,Workload,Operation,Query,Value Type,Filter,Latency (ms),Documents Returned,Documents Examined,Keys Examined,Execution Stages
+baseline,1,W1_Product_Focused,1,Q2_Supplier,Varied,"{""supplierID"": ""S070""}",9.2195,42,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,2,Q4_Product_ID,Varied,"{""productID"": ""TP00078""}",6.9962,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,3,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",6.1956,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,4,Q4_Product_ID,Varied,"{""productID"": ""TP04284""}",9.6611,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,5,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",6.0963,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,6,Q2_Supplier,Varied,"{""supplierID"": ""S100""}",9.1787,46,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,7,Q4_Product_ID,Varied,"{""productID"": ""TP04783""}",8.7855,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,8,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",7.0344,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,9,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.6001,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,10,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.7973,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,11,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.9409,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,12,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",9.3531,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,13,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",7.6177,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,14,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",9.3215,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,15,Q1_Category,Varied,"{""category"": ""Smartphone""}",10.1354,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,16,Q2_Supplier,Varied,"{""supplierID"": ""S009""}",9.4481,58,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,17,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.5406,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,18,Q1_Category,Varied,"{""category"": ""Tablet""}",12.4178,615,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,19,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",12.5828,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,20,Q4_Product_ID,Varied,"{""productID"": ""TP04872""}",6.7924,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,21,Q1_Category,Varied,"{""category"": ""Laptop""}",16.8604,663,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,22,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",7.9356,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,23,Q1_Category,Fixed,"{""category"": ""Mouse""}",14.2466,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,24,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.6409,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,25,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",11.182,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,26,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",6.8092,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,27,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.266,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,28,Q4_Product_ID,Varied,"{""productID"": ""TP00596""}",8.3643,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,29,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",9.0387,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,30,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.7006,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,31,Q1_Category,Varied,"{""category"": ""Laptop""}",11.6186,663,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,32,Q1_Category,Fixed,"{""category"": ""Mouse""}",15.1615,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,33,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",12.4147,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,34,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",5.6221,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,35,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",6.2941,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,36,Q1_Category,Fixed,"{""category"": ""Mouse""}",6.5815,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,37,Q1_Category,Fixed,"{""category"": ""Mouse""}",13.5418,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,38,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",5.6533,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,39,Q2_Supplier,Varied,"{""supplierID"": ""S049""}",9.332,53,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,40,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",12.7952,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,41,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",12.0674,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,42,Q1_Category,Varied,"{""category"": ""Smartphone""}",12.7842,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,43,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.4644,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,44,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",9.4642,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,45,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",7.2241,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,46,Q1_Category,Fixed,"{""category"": ""Mouse""}",8.4907,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,47,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.5092,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,48,Q1_Category,Varied,"{""category"": ""Monitor""}",11.9229,631,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,49,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.5351,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,50,Q1_Category,Varied,"{""category"": ""Tablet""}",11.2756,615,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,51,Q1_Category,Varied,"{""category"": ""Monitor""}",8.1376,631,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,52,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.2338,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,53,Q4_Product_ID,Varied,"{""productID"": ""TP00673""}",4.7509,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,54,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",8.3416,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,55,Q1_Category,Varied,"{""category"": ""Smartphone""}",8.2542,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,56,Q1_Category,Fixed,"{""category"": ""Mouse""}",8.7392,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,57,Q4_Product_ID,Varied,"{""productID"": ""TP01675""}",4.8003,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,58,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",5.6528,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,59,Q4_Product_ID,Varied,"{""productID"": ""TP04744""}",7.6665,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,60,Q1_Category,Fixed,"{""category"": ""Mouse""}",8.723,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,61,Q1_Category,Fixed,"{""category"": ""Mouse""}",8.6471,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,62,Q1_Category,Varied,"{""category"": ""Printer""}",8.1462,607,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,63,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.2896,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,64,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",9.088,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,65,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.8723,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,66,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.8248,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,67,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",12.605,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,68,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",12.9824,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,69,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.0253,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,70,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",6.5804,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,71,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.297,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,72,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",6.628,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,73,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.1567,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,74,Q1_Category,Varied,"{""category"": ""Monitor""}",10.6126,631,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,75,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",11.7922,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,76,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.3805,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,77,Q2_Supplier,Varied,"{""supplierID"": ""S064""}",7.9138,45,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,78,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.8302,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,79,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",4.9682,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,80,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.0845,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,81,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.6907,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,82,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.4119,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,83,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.407,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,84,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",11.1331,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,85,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",16.3213,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,86,Q1_Category,Fixed,"{""category"": ""Mouse""}",15.5524,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,87,Q2_Supplier,Varied,"{""supplierID"": ""S034""}",11.1453,47,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,88,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.5351,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,89,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.6553,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,90,Q1_Category,Varied,"{""category"": ""Laptop""}",14.7905,663,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,91,Q1_Category,Varied,"{""category"": ""Smartphone""}",21.4994,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,92,Q2_Supplier,Varied,"{""supplierID"": ""S011""}",10.0948,47,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,93,Q2_Supplier,Varied,"{""supplierID"": ""S003""}",12.2615,45,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,94,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",14.449,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,95,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",13.219,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,96,Q1_Category,Fixed,"{""category"": ""Mouse""}",14.1831,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,97,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",14.8313,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,98,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.9387,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,99,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",12.2605,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,100,Q2_Supplier,Varied,"{""supplierID"": ""S095""}",9.5512,50,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,101,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",12.3945,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,102,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",13.6134,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,103,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",13.7823,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,104,Q4_Product_ID,Varied,"{""productID"": ""TP02459""}",7.8396,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,105,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",14.0912,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,106,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.6079,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,107,Q1_Category,Varied,"{""category"": ""Smartphone""}",14.7739,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,108,Q1_Category,Varied,"{""category"": ""Monitor""}",10.3906,631,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,109,Q1_Category,Varied,"{""category"": ""Monitor""}",15.4433,631,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,110,Q1_Category,Varied,"{""category"": ""Laptop""}",14.9174,663,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,111,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",12.8243,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,112,Q1_Category,Fixed,"{""category"": ""Mouse""}",15.3358,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,113,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",13.7815,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,114,Q2_Supplier,Varied,"{""supplierID"": ""S069""}",12.3382,67,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,115,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",6.946,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,116,Q1_Category,Varied,"{""category"": ""Smartphone""}",10.5031,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,117,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.9172,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,118,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",12.1559,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,119,Q1_Category,Varied,"{""category"": ""Keyboard""}",13.9256,635,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,120,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",15.1232,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,121,Q4_Product_ID,Varied,"{""productID"": ""TP03244""}",10.9346,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,122,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",12.918,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,123,Q1_Category,Varied,"{""category"": ""Printer""}",17.5308,607,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,124,Q1_Category,Varied,"{""category"": ""Keyboard""}",19.5007,635,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,125,Q2_Supplier,Varied,"{""supplierID"": ""S064""}",13.0621,45,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,126,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",14.2363,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,127,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",16.0702,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,128,Q4_Product_ID,Varied,"{""productID"": ""TP00327""}",15.4825,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,129,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",11.4829,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,130,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",16.9964,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,131,Q1_Category,Varied,"{""category"": ""Laptop""}",14.5502,663,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,132,Q1_Category,Varied,"{""category"": ""Monitor""}",11.4363,631,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,133,Q1_Category,Varied,"{""category"": ""Tablet""}",12.6548,615,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,134,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",9.5526,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,135,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.5645,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,136,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.7854,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,137,Q1_Category,Varied,"{""category"": ""Smartphone""}",15.5094,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,138,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.0842,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,139,Q2_Supplier,Varied,"{""supplierID"": ""S031""}",9.104,45,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,140,Q2_Supplier,Varied,"{""supplierID"": ""S086""}",8.9708,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,141,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",5.0361,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,142,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",18.4026,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,143,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",9.6034,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,144,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.1634,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,145,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",9.8723,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,146,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.4657,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,147,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.0406,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,148,Q2_Supplier,Varied,"{""supplierID"": ""S008""}",14.092,41,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,149,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.0774,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,150,Q1_Category,Varied,"{""category"": ""Desktop""}",15.0012,601,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,151,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.6705,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,152,Q2_Supplier,Varied,"{""supplierID"": ""S001""}",7.5607,46,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,153,Q1_Category,Varied,"{""category"": ""Keyboard""}",11.1859,635,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,154,Q2_Supplier,Varied,"{""supplierID"": ""S017""}",5.9738,58,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,155,Q2_Supplier,Varied,"{""supplierID"": ""S022""}",6.9013,52,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,156,Q2_Supplier,Varied,"{""supplierID"": ""S031""}",6.3032,45,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,157,Q2_Supplier,Varied,"{""supplierID"": ""S011""}",9.4819,47,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,158,Q4_Product_ID,Varied,"{""productID"": ""TP04632""}",7.6223,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,159,Q1_Category,Varied,"{""category"": ""Desktop""}",7.4688,601,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,160,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.8712,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,161,Q2_Supplier,Varied,"{""supplierID"": ""S015""}",6.1646,45,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,162,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",9.698,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,163,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",7.6675,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,164,Q4_Product_ID,Varied,"{""productID"": ""TP01957""}",4.0201,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,165,Q2_Supplier,Varied,"{""supplierID"": ""S078""}",8.8975,44,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,166,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",7.1303,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,167,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",7.2095,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,168,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.6204,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,169,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.8113,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,170,Q4_Product_ID,Varied,"{""productID"": ""TP02575""}",6.7407,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,171,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",6.9491,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,172,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",7.5827,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,173,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",6.8014,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,174,Q2_Supplier,Varied,"{""supplierID"": ""S099""}",8.0683,54,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,175,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",9.4476,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,176,Q2_Supplier,Varied,"{""supplierID"": ""S028""}",9.4762,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,177,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.8734,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,178,Q1_Category,Varied,"{""category"": ""Keyboard""}",10.7559,635,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,179,Q1_Category,Varied,"{""category"": ""Tablet""}",11.9632,615,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,180,Q1_Category,Varied,"{""category"": ""Smartphone""}",11.9755,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,181,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.4353,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,182,Q2_Supplier,Varied,"{""supplierID"": ""S017""}",9.2147,58,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,183,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.9234,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,184,Q1_Category,Varied,"{""category"": ""Laptop""}",11.7405,663,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,185,Q1_Category,Varied,"{""category"": ""Laptop""}",12.7797,663,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,186,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",10.1771,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,187,Q1_Category,Varied,"{""category"": ""Tablet""}",12.0549,615,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,188,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.64,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,189,Q4_Product_ID,Varied,"{""productID"": ""TP02592""}",9.2966,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,190,Q1_Category,Varied,"{""category"": ""Keyboard""}",11.7222,635,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,191,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.0705,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,192,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.3542,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,193,Q1_Category,Varied,"{""category"": ""Laptop""}",11.6054,663,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,194,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.8558,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,195,Q2_Supplier,Varied,"{""supplierID"": ""S098""}",10.1259,46,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,196,Q1_Category,Fixed,"{""category"": ""Mouse""}",14.3589,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,197,Q4_Product_ID,Varied,"{""productID"": ""TP04668""}",10.6724,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,198,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",11.2735,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,199,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.8843,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,200,Q2_Supplier,Varied,"{""supplierID"": ""S072""}",8.9601,57,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,201,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.4195,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,202,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.0947,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,203,Q1_Category,Varied,"{""category"": ""Desktop""}",14.8226,601,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,204,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",12.2345,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,205,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.8435,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,206,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.5202,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,207,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.8617,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,208,Q1_Category,Fixed,"{""category"": ""Mouse""}",13.5682,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,209,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.5431,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,210,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.264,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,211,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.2362,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,212,Q1_Category,Varied,"{""category"": ""Smartphone""}",10.4473,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,213,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.8123,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,214,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.1972,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,215,Q2_Supplier,Varied,"{""supplierID"": ""S074""}",12.7181,47,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,216,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",12.2485,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,217,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",10.7308,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,218,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.2692,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,219,Q1_Category,Varied,"{""category"": ""Laptop""}",11.3235,663,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,220,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",7.8403,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,221,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",9.2913,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,222,Q1_Category,Varied,"{""category"": ""Smartphone""}",15.7171,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,223,Q2_Supplier,Varied,"{""supplierID"": ""S069""}",9.4615,67,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,224,Q4_Product_ID,Varied,"{""productID"": ""TP03436""}",8.7102,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,225,Q1_Category,Varied,"{""category"": ""Monitor""}",14.2097,631,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,226,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",16.7355,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,227,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.0141,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,228,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",8.5227,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,229,Q1_Category,Varied,"{""category"": ""Desktop""}",9.4042,601,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,230,Q1_Category,Varied,"{""category"": ""Printer""}",6.4717,607,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,231,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.5193,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,232,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.5587,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,233,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.3731,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,234,Q4_Product_ID,Varied,"{""productID"": ""TP03747""}",9.2119,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,235,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.1956,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,236,Q2_Supplier,Varied,"{""supplierID"": ""S043""}",6.4156,45,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,237,Q1_Category,Varied,"{""category"": ""Keyboard""}",9.6626,635,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,238,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.9362,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,239,Q1_Category,Fixed,"{""category"": ""Mouse""}",8.9873,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,240,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.5322,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,241,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.7582,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,242,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.3562,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,243,Q2_Supplier,Varied,"{""supplierID"": ""S056""}",7.673,50,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,244,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.9013,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,245,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.5027,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,246,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.8824,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,247,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.9102,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,248,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.7956,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,249,Q2_Supplier,Varied,"{""supplierID"": ""S099""}",10.0033,54,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,250,Q4_Product_ID,Varied,"{""productID"": ""TP01074""}",9.5278,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,251,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.133,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,252,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",9.3581,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,253,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.9698,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,254,Q4_Product_ID,Varied,"{""productID"": ""TP02593""}",10.2563,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,255,Q1_Category,Fixed,"{""category"": ""Mouse""}",13.988,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,256,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",11.7626,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,257,Q1_Category,Varied,"{""category"": ""Printer""}",12.0842,607,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,258,Q2_Supplier,Varied,"{""supplierID"": ""S062""}",7.9353,49,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,259,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.226,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,260,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.0879,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,261,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.3396,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,262,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",17.5694,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,263,Q1_Category,Fixed,"{""category"": ""Mouse""}",15.7896,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,264,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.6532,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,265,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.2851,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,266,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",13.1685,805,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,267,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",7.9876,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,268,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.9915,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,269,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",15.1298,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,270,Q2_Supplier,Varied,"{""supplierID"": ""S079""}",12.711,49,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,271,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",11.1109,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,272,Q2_Supplier,Varied,"{""supplierID"": ""S021""}",10.2927,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,273,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",7.5249,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,274,Q1_Category,Varied,"{""category"": ""Keyboard""}",13.3087,635,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,275,Q1_Category,Varied,"{""category"": ""Tablet""}",16.2441,615,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,276,Q1_Category,Varied,"{""category"": ""Keyboard""}",12.2443,635,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,277,Q4_Product_ID,Varied,"{""productID"": ""TP02177""}",5.8052,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,278,Q1_Category,Varied,"{""category"": ""Keyboard""}",10.8513,635,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,279,Q1_Category,Varied,"{""category"": ""Smartphone""}",12.0921,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,280,Q2_Supplier,Varied,"{""supplierID"": ""S048""}",9.403,60,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,281,Q1_Category,Fixed,"{""category"": ""Mouse""}",5.1908,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,282,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",6.3028,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,283,Q2_Supplier,Varied,"{""supplierID"": ""S040""}",7.0974,52,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,284,Q4_Product_ID,Varied,"{""productID"": ""TP02018""}",6.3452,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,285,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",7.3216,307,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,286,Q1_Category,Varied,"{""category"": ""Smartphone""}",10.9021,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,287,Q2_Supplier,Varied,"{""supplierID"": ""S071""}",6.6372,55,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,288,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",9.2851,536,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,289,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.0377,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,290,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.719,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,291,Q2_Supplier,Varied,"{""supplierID"": ""S071""}",10.0227,55,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,292,Q1_Category,Varied,"{""category"": ""Smartphone""}",11.0128,614,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,293,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.9396,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,294,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",9.0832,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,295,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.5284,51,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,296,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",9.2426,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,297,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.4952,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,298,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.8162,634,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,299,Q4_Product_ID,Varied,"{""productID"": ""TP02138""}",8.5003,1,5000,0,COLLSCAN
+baseline,1,W1_Product_Focused,300,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.272,307,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,1,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.8881,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,2,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",10.3893,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,3,Q5_Customer_Sales,Varied,"{""customerID"": ""C0634""}",11.4183,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,4,Q4_Product_ID,Varied,"{""productID"": ""TP00023""}",6.3474,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,5,Q1_Category,Fixed,"{""category"": ""Mouse""}",13.1007,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,6,Q4_Product_ID,Varied,"{""productID"": ""TP02362""}",8.6805,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,7,Q4_Product_ID,Varied,"{""productID"": ""TP01288""}",9.6395,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,8,Q5_Customer_Sales,Varied,"{""customerID"": ""C0286""}",9.7862,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,9,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",11.1731,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,10,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.7266,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,11,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",9.2788,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,12,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.8595,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,13,Q1_Category,Fixed,"{""category"": ""Mouse""}",16.8216,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,14,Q5_Customer_Sales,Varied,"{""customerID"": ""C0447""}",6.4486,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,15,Q1_Category,Fixed,"{""category"": ""Mouse""}",13.9771,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,16,Q5_Customer_Sales,Varied,"{""customerID"": ""C0157""}",6.4624,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,17,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",13.2244,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,18,Q4_Product_ID,Varied,"{""productID"": ""TP02318""}",6.8204,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,19,Q5_Customer_Sales,Varied,"{""customerID"": ""C0988""}",9.7416,7,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,20,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",9.1625,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,21,Q5_Customer_Sales,Varied,"{""customerID"": ""C0501""}",5.455,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,22,Q5_Customer_Sales,Varied,"{""customerID"": ""C0030""}",8.6322,2,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,23,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.4157,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,24,Q5_Customer_Sales,Varied,"{""customerID"": ""C0508""}",8.7363,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,25,Q4_Product_ID,Varied,"{""productID"": ""TP01222""}",6.4478,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,26,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.4515,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,27,Q1_Category,Varied,"{""category"": ""Printer""}",13.0152,607,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,28,Q5_Customer_Sales,Varied,"{""customerID"": ""C0875""}",6.7855,3,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,29,Q5_Customer_Sales,Varied,"{""customerID"": ""C0617""}",5.2626,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,30,Q5_Customer_Sales,Varied,"{""customerID"": ""C0013""}",9.0641,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,31,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.4229,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,32,Q1_Category,Varied,"{""category"": ""Smartphone""}",11.3067,614,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,33,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.4725,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,34,Q1_Category,Varied,"{""category"": ""Smartphone""}",11.219,614,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,35,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.8868,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,36,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.9345,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,37,Q5_Customer_Sales,Varied,"{""customerID"": ""C0828""}",9.195,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,38,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",6.6706,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,39,Q1_Category,Varied,"{""category"": ""Printer""}",9.78,607,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,40,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.177,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,41,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.6211,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,42,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.0421,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,43,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.1599,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,44,Q5_Customer_Sales,Varied,"{""customerID"": ""C0874""}",6.1941,7,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,45,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.2591,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,46,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",5.4459,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,47,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.8773,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,48,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.8189,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,49,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.0697,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,50,Q4_Product_ID,Varied,"{""productID"": ""TP01914""}",9.1368,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,51,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.1961,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,52,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.9579,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,53,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.7943,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,54,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.0053,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,55,Q1_Category,Varied,"{""category"": ""Smartphone""}",6.46,614,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,56,Q4_Product_ID,Varied,"{""productID"": ""TP03692""}",7.9403,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,57,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.1549,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,58,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.8358,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,59,Q5_Customer_Sales,Varied,"{""customerID"": ""C0755""}",5.8188,2,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,60,Q1_Category,Varied,"{""category"": ""Desktop""}",10.9613,601,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,61,Q5_Customer_Sales,Varied,"{""customerID"": ""C0797""}",7.4116,7,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,62,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.9583,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,63,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",6.4117,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,64,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.7468,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,65,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.188,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,66,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",10.1793,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,67,Q5_Customer_Sales,Varied,"{""customerID"": ""C0346""}",10.3909,3,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,68,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.8746,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,69,Q5_Customer_Sales,Varied,"{""customerID"": ""C0654""}",7.546,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,70,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.4131,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,71,Q4_Product_ID,Varied,"{""productID"": ""TP04664""}",6.0389,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,72,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.7335,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,73,Q1_Category,Varied,"{""category"": ""Laptop""}",7.4998,663,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,74,Q1_Category,Fixed,"{""category"": ""Mouse""}",7.2649,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,75,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.0453,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,76,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.1077,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,77,Q4_Product_ID,Varied,"{""productID"": ""TP01361""}",5.601,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,78,Q1_Category,Fixed,"{""category"": ""Mouse""}",8.0618,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,79,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.105,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,80,Q1_Category,Fixed,"{""category"": ""Mouse""}",5.9841,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,81,Q1_Category,Varied,"{""category"": ""Printer""}",9.0994,607,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,82,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",4.9314,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,83,Q5_Customer_Sales,Varied,"{""customerID"": ""C0445""}",6.7674,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,84,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.1591,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,85,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.6061,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,86,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.8706,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,87,Q1_Category,Varied,"{""category"": ""Desktop""}",11.0216,601,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,88,Q4_Product_ID,Varied,"{""productID"": ""TP01843""}",8.2345,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,89,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.353,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,90,Q5_Customer_Sales,Varied,"{""customerID"": ""C0463""}",7.1765,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,91,Q1_Category,Varied,"{""category"": ""Laptop""}",11.2923,663,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,92,Q4_Product_ID,Varied,"{""productID"": ""TP01167""}",7.8198,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,93,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.177,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,94,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.9565,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,95,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.2774,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,96,Q5_Customer_Sales,Varied,"{""customerID"": ""C0520""}",9.0654,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,97,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.9513,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,98,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.4557,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,99,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.9061,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,100,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.6917,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,101,Q1_Category,Fixed,"{""category"": ""Mouse""}",11.4806,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,102,Q5_Customer_Sales,Varied,"{""customerID"": ""C0432""}",9.2539,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,103,Q1_Category,Varied,"{""category"": ""Keyboard""}",12.3764,635,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,104,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.2857,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,105,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",7.3453,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,106,Q5_Customer_Sales,Varied,"{""customerID"": ""C0250""}",8.9076,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,107,Q1_Category,Varied,"{""category"": ""Printer""}",11.3773,607,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,108,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.3833,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,109,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.1004,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,110,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.9306,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,111,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",10.1245,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,112,Q5_Customer_Sales,Varied,"{""customerID"": ""C0537""}",10.0261,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,113,Q1_Category,Varied,"{""category"": ""Tablet""}",10.9138,615,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,114,Q1_Category,Fixed,"{""category"": ""Mouse""}",8.6633,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,115,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.1273,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,116,Q5_Customer_Sales,Varied,"{""customerID"": ""C0667""}",6.283,2,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,117,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.1047,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,118,Q1_Category,Varied,"{""category"": ""Desktop""}",10.9311,601,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,119,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.6254,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,120,Q1_Category,Fixed,"{""category"": ""Mouse""}",10.358,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,121,Q5_Customer_Sales,Varied,"{""customerID"": ""C0448""}",8.8724,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,122,Q4_Product_ID,Varied,"{""productID"": ""TP03851""}",5.4133,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,123,Q1_Category,Varied,"{""category"": ""Laptop""}",9.7539,663,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,124,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",5.3981,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,125,Q5_Customer_Sales,Varied,"{""customerID"": ""C0181""}",6.3047,7,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,126,Q4_Product_ID,Varied,"{""productID"": ""TP00585""}",3.0254,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,127,Q5_Customer_Sales,Varied,"{""customerID"": ""C0043""}",8.9266,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,128,Q5_Customer_Sales,Varied,"{""customerID"": ""C0372""}",5.8225,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,129,Q5_Customer_Sales,Varied,"{""customerID"": ""C0440""}",5.7462,3,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,130,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.1527,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,131,Q1_Category,Varied,"{""category"": ""Smartphone""}",9.624,614,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,132,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.6436,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,133,Q1_Category,Varied,"{""category"": ""Tablet""}",8.9534,615,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,134,Q1_Category,Varied,"{""category"": ""Laptop""}",13.5225,663,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,135,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.2351,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,136,Q4_Product_ID,Varied,"{""productID"": ""TP04523""}",6.8352,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,137,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",6.2485,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,138,Q5_Customer_Sales,Varied,"{""customerID"": ""C0907""}",7.5206,2,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,139,Q1_Category,Varied,"{""category"": ""Tablet""}",12.1483,615,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,140,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.9012,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,141,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.3936,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,142,Q5_Customer_Sales,Varied,"{""customerID"": ""C0357""}",8.1578,7,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,143,Q4_Product_ID,Varied,"{""productID"": ""TP01622""}",10.8236,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,144,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",11.4164,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,145,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",11.4508,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,146,Q5_Customer_Sales,Varied,"{""customerID"": ""C0275""}",10.9075,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,147,Q4_Product_ID,Varied,"{""productID"": ""TP01425""}",13.6237,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,148,Q1_Category,Fixed,"{""category"": ""Mouse""}",13.1614,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,149,Q5_Customer_Sales,Varied,"{""customerID"": ""C0503""}",7.6851,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,150,Q5_Customer_Sales,Varied,"{""customerID"": ""C0478""}",12.2287,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,151,Q5_Customer_Sales,Varied,"{""customerID"": ""C0582""}",9.5507,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,152,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",10.5575,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,153,Q4_Product_ID,Varied,"{""productID"": ""TP04876""}",10.167,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,154,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.2933,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,155,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.0695,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,156,Q5_Customer_Sales,Varied,"{""customerID"": ""C0876""}",10.9779,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,157,Q1_Category,Varied,"{""category"": ""Printer""}",13.4496,607,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,158,Q1_Category,Fixed,"{""category"": ""Mouse""}",8.6402,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,159,Q4_Product_ID,Varied,"{""productID"": ""TP02178""}",7.4682,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,160,Q1_Category,Varied,"{""category"": ""Printer""}",10.0076,607,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,161,Q5_Customer_Sales,Varied,"{""customerID"": ""C0846""}",11.5293,7,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,162,Q4_Product_ID,Varied,"{""productID"": ""TP00490""}",12.6862,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,163,Q1_Category,Varied,"{""category"": ""Smartphone""}",16.4507,614,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,164,Q5_Customer_Sales,Varied,"{""customerID"": ""C0548""}",7.4995,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,165,Q5_Customer_Sales,Varied,"{""customerID"": ""C0381""}",13.0998,2,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,166,Q1_Category,Varied,"{""category"": ""Keyboard""}",14.7302,635,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,167,Q4_Product_ID,Varied,"{""productID"": ""TP03721""}",10.1123,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,168,Q5_Customer_Sales,Varied,"{""customerID"": ""C0277""}",6.2228,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,169,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",14.3366,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,170,Q5_Customer_Sales,Varied,"{""customerID"": ""C0609""}",7.072,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,171,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.4395,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,172,Q5_Customer_Sales,Varied,"{""customerID"": ""C0187""}",8.3198,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,173,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.6416,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,174,Q5_Customer_Sales,Varied,"{""customerID"": ""C0704""}",6.7424,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,175,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.3549,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,176,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",9.684,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,177,Q4_Product_ID,Varied,"{""productID"": ""TP02387""}",7.1867,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,178,Q5_Customer_Sales,Varied,"{""customerID"": ""C0252""}",7.2128,3,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,179,Q5_Customer_Sales,Varied,"{""customerID"": ""C0681""}",5.9917,7,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,180,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.4174,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,181,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.3203,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,182,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.4094,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,183,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.6949,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,184,Q1_Category,Varied,"{""category"": ""Monitor""}",13.9139,631,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,185,Q1_Category,Fixed,"{""category"": ""Mouse""}",18.9576,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,186,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",7.6194,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,187,Q5_Customer_Sales,Varied,"{""customerID"": ""C0109""}",8.4266,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,188,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.8535,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,189,Q1_Category,Varied,"{""category"": ""Keyboard""}",13.5094,635,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,190,Q5_Customer_Sales,Varied,"{""customerID"": ""C0831""}",8.7454,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,191,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.2554,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,192,Q5_Customer_Sales,Varied,"{""customerID"": ""C0497""}",8.6763,3,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,193,Q5_Customer_Sales,Varied,"{""customerID"": ""C0849""}",6.3409,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,194,Q5_Customer_Sales,Varied,"{""customerID"": ""C0728""}",8.4128,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,195,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",4.7697,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,196,Q1_Category,Fixed,"{""category"": ""Mouse""}",14.1679,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,197,Q5_Customer_Sales,Varied,"{""customerID"": ""C0854""}",6.8803,8,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,198,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.2635,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,199,Q1_Category,Fixed,"{""category"": ""Mouse""}",6.9309,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,200,Q4_Product_ID,Varied,"{""productID"": ""TP00586""}",8.5042,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,201,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.9167,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,202,Q4_Product_ID,Varied,"{""productID"": ""TP03484""}",6.9904,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,203,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.7083,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,204,Q4_Product_ID,Varied,"{""productID"": ""TP01284""}",7.8624,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,205,Q4_Product_ID,Varied,"{""productID"": ""TP03348""}",6.9238,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,206,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.5533,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,207,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.1143,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,208,Q5_Customer_Sales,Varied,"{""customerID"": ""C0852""}",6.877,7,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,209,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",4.7338,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,210,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.2467,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,211,Q5_Customer_Sales,Varied,"{""customerID"": ""C0688""}",9.0041,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,212,Q5_Customer_Sales,Varied,"{""customerID"": ""C0124""}",9.3363,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,213,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",5.8285,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,214,Q1_Category,Fixed,"{""category"": ""Mouse""}",7.5687,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,215,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",10.9956,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,216,Q1_Category,Varied,"{""category"": ""Desktop""}",9.6292,601,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,217,Q4_Product_ID,Varied,"{""productID"": ""TP02521""}",5.577,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,218,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.3892,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,219,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.0453,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,220,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.6631,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,221,Q5_Customer_Sales,Varied,"{""customerID"": ""C0752""}",6.7403,3,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,222,Q4_Product_ID,Varied,"{""productID"": ""TP00616""}",8.5281,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,223,Q5_Customer_Sales,Varied,"{""customerID"": ""C0993""}",5.8153,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,224,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",5.4227,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,225,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.2758,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,226,Q5_Customer_Sales,Varied,"{""customerID"": ""C0628""}",6.8494,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,227,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.3649,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,228,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.1021,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,229,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",7.084,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,230,Q1_Category,Varied,"{""category"": ""Keyboard""}",8.2521,635,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,231,Q5_Customer_Sales,Varied,"{""customerID"": ""C0670""}",5.6434,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,232,Q1_Category,Fixed,"{""category"": ""Mouse""}",7.8448,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,233,Q5_Customer_Sales,Varied,"{""customerID"": ""C0331""}",5.4539,3,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,234,Q1_Category,Varied,"{""category"": ""Keyboard""}",10.2685,635,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,235,Q1_Category,Fixed,"{""category"": ""Mouse""}",8.6111,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,236,Q4_Product_ID,Varied,"{""productID"": ""TP04866""}",4.7974,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,237,Q5_Customer_Sales,Varied,"{""customerID"": ""C0089""}",7.5498,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,238,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.2616,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,239,Q4_Product_ID,Varied,"{""productID"": ""TP04833""}",6.6837,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,240,Q5_Customer_Sales,Varied,"{""customerID"": ""C0472""}",7.8408,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,241,Q5_Customer_Sales,Varied,"{""customerID"": ""C0554""}",7.4989,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,242,Q5_Customer_Sales,Varied,"{""customerID"": ""C0477""}",5.9426,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,243,Q1_Category,Varied,"{""category"": ""Keyboard""}",4.9915,635,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,244,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",6.2244,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,245,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.1198,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,246,Q1_Category,Varied,"{""category"": ""Laptop""}",8.1384,663,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,247,Q5_Customer_Sales,Varied,"{""customerID"": ""C0962""}",9.2676,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,248,Q4_Product_ID,Varied,"{""productID"": ""TP00942""}",5.8918,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,249,Q5_Customer_Sales,Varied,"{""customerID"": ""C0917""}",5.2014,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,250,Q1_Category,Varied,"{""category"": ""Laptop""}",10.5764,663,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,251,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",6.0096,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,252,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",11.6564,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,253,Q4_Product_ID,Varied,"{""productID"": ""TP00667""}",6.4875,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,254,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.9075,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,255,Q5_Customer_Sales,Varied,"{""customerID"": ""C0819""}",9.0445,10,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,256,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.096,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,257,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.6267,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,258,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.7223,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,259,Q1_Category,Varied,"{""category"": ""Tablet""}",11.2044,615,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,260,Q5_Customer_Sales,Varied,"{""customerID"": ""C0333""}",7.5052,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,261,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",4.1302,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,262,Q1_Category,Varied,"{""category"": ""Keyboard""}",9.8883,635,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,263,Q1_Category,Fixed,"{""category"": ""Mouse""}",6.1513,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,264,Q5_Customer_Sales,Varied,"{""customerID"": ""C0805""}",6.4872,7,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,265,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.3128,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,266,Q1_Category,Fixed,"{""category"": ""Mouse""}",8.1188,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,267,Q1_Category,Fixed,"{""category"": ""Mouse""}",6.4369,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,268,Q1_Category,Varied,"{""category"": ""Laptop""}",11.2819,663,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,269,Q1_Category,Fixed,"{""category"": ""Mouse""}",6.3982,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,270,Q4_Product_ID,Varied,"{""productID"": ""TP01898""}",5.8687,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,271,Q4_Product_ID,Varied,"{""productID"": ""TP02169""}",5.7765,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,272,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",7.5163,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,273,Q1_Category,Varied,"{""category"": ""Smartphone""}",8.0104,614,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,274,Q5_Customer_Sales,Varied,"{""customerID"": ""C0351""}",6.3529,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,275,Q5_Customer_Sales,Varied,"{""customerID"": ""C0390""}",5.9965,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,276,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.599,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,277,Q4_Product_ID,Varied,"{""productID"": ""TP01966""}",5.4724,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,278,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",5.799,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,279,Q5_Customer_Sales,Varied,"{""customerID"": ""C0071""}",9.6548,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,280,Q4_Product_ID,Varied,"{""productID"": ""TP04463""}",6.833,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,281,Q5_Customer_Sales,Varied,"{""customerID"": ""C0772""}",8.0559,3,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,282,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",6.1709,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,283,Q5_Customer_Sales,Varied,"{""customerID"": ""C0946""}",9.9136,3,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,284,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",9.0711,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,285,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.2921,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,286,Q5_Customer_Sales,Varied,"{""customerID"": ""C0877""}",7.0971,5,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,287,Q1_Category,Fixed,"{""category"": ""Mouse""}",12.3247,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,288,Q1_Category,Varied,"{""category"": ""Smartphone""}",9.2514,614,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,289,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",7.3534,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,290,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",8.4414,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,291,Q4_Product_ID,Varied,"{""productID"": ""TP02366""}",7.0352,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,292,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",8.5204,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,293,Q4_Product_ID,Varied,"{""productID"": ""TP00269""}",11.1891,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,294,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",7.0331,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,295,Q5_Customer_Sales,Varied,"{""customerID"": ""C0586""}",6.0268,6,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,296,Q1_Category,Varied,"{""category"": ""Keyboard""}",11.2437,635,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,297,Q1_Category,Fixed,"{""category"": ""Mouse""}",9.1107,634,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,298,Q4_Product_ID,Fixed,"{""productID"": ""TP00001""}",7.4554,1,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,299,Q5_Customer_Sales,Fixed,"{""customerID"": ""C0523""}",13.1593,4,5000,0,COLLSCAN
+baseline,1,W2_Sales_Focused,300,Q1_Category,Varied,"{""category"": ""Tablet""}",13.0123,615,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,1,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.496,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,2,Q2_Supplier,Varied,"{""supplierID"": ""S041""}",8.5586,67,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,3,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",12.2502,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,4,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00474""}",6.2801,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,5,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02822""}",3.4134,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,6,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.3429,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,7,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",7.2749,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,8,Q2_Supplier,Varied,"{""supplierID"": ""S012""}",9.9292,46,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,9,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",2.6404,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,10,Q2_Supplier,Varied,"{""supplierID"": ""S057""}",5.6285,47,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,11,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",4.4162,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,12,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.2218,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,13,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",10.107,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,14,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.0626,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,15,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02468""}",6.1061,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,16,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",12.0872,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,17,Q2_Supplier,Varied,"{""supplierID"": ""S014""}",9.5845,45,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,18,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02427""}",7.4917,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,19,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",14.7877,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,20,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",12.9131,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,21,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",6.2877,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,22,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.6576,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,23,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",4.5575,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,24,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",11.625,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,25,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.1302,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,26,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",7.3958,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,27,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.3767,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,28,Q2_Supplier,Varied,"{""supplierID"": ""S029""}",11.1588,53,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,29,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",12.4878,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,30,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.3041,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,31,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.6896,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,32,Q2_Supplier,Varied,"{""supplierID"": ""S077""}",8.1275,53,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,33,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",8.4673,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,34,Q2_Supplier,Varied,"{""supplierID"": ""S010""}",12.5322,58,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,35,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00971""}",4.9303,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,36,Q2_Supplier,Varied,"{""supplierID"": ""S097""}",8.9979,34,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,37,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.5117,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,38,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.0523,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,39,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",10.0378,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,40,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.0435,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,41,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03213""}",5.719,3,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,42,Q2_Supplier,Varied,"{""supplierID"": ""S003""}",9.2754,45,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,43,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.6166,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,44,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.2924,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,45,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.2728,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,46,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.4091,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,47,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03920""}",5.3147,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,48,Q2_Supplier,Varied,"{""supplierID"": ""S053""}",9.273,45,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,49,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00240""}",5.1538,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,50,Q2_Supplier,Varied,"{""supplierID"": ""S060""}",10.4644,41,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,51,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",12.3642,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,52,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01301""}",4.7573,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,53,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.6417,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,54,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",8.5815,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,55,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.6327,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,56,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03852""}",5.3641,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,57,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.393,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,58,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",17.6517,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,59,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",13.4565,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,60,Q2_Supplier,Varied,"{""supplierID"": ""S032""}",9.6326,64,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,61,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.6631,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,62,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",10.8499,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,63,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",10.3947,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,64,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",6.3342,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,65,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.0944,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,66,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",2.9564,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,67,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",4.7881,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,68,Q2_Supplier,Varied,"{""supplierID"": ""S057""}",8.2148,47,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,69,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",3.7917,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,70,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.4573,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,71,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02940""}",5.1805,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,72,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.6453,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,73,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.0849,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,74,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.9816,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,75,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",6.4637,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,76,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00773""}",6.01,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,77,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",13.4024,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,78,Q2_Supplier,Varied,"{""supplierID"": ""S011""}",10.1285,47,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,79,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00482""}",3.612,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,80,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.0638,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,81,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",15.1399,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,82,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",11.7912,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,83,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",13.7296,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,84,Q2_Supplier,Varied,"{""supplierID"": ""S015""}",5.6179,45,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,85,Q2_Supplier,Varied,"{""supplierID"": ""S090""}",6.2299,35,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,86,Q2_Supplier,Varied,"{""supplierID"": ""S075""}",13.6347,35,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,87,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",4.9576,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,88,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.8387,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,89,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",9.2507,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,90,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",16.6501,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,91,Q2_Supplier,Varied,"{""supplierID"": ""S045""}",9.3157,55,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,92,Q2_Supplier,Varied,"{""supplierID"": ""S038""}",5.2238,45,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,93,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.9429,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,94,Q6_Stock_Transactions,Varied,"{""productID"": ""TP04046""}",7.2074,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,95,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",11.3813,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,96,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.7551,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,97,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.1735,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,98,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.7706,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,99,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00851""}",5.5484,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,100,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",16.4591,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,101,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",4.1908,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,102,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01057""}",9.0384,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,103,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",6.8441,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,104,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",17.1344,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,105,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",3.2955,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,106,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",6.8594,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,107,Q2_Supplier,Varied,"{""supplierID"": ""S053""}",9.0502,45,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,108,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",4.681,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,109,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",3.5328,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,110,Q6_Stock_Transactions,Varied,"{""productID"": ""TP04141""}",4.1774,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,111,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",7.2017,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,112,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",7.3603,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,113,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",11.0676,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,114,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01650""}",4.9931,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,115,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.6979,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,116,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03113""}",4.4146,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,117,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00270""}",2.6276,3,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,118,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.69,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,119,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.9507,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,120,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",12.3754,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,121,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",14.7243,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,122,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",11.0522,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,123,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",6.613,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,124,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",9.7972,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,125,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00058""}",5.4313,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,126,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",14.4698,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,127,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.5483,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,128,Q2_Supplier,Varied,"{""supplierID"": ""S053""}",9.8269,45,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,129,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01291""}",6.2773,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,130,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",13.2319,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,131,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",13.7025,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,132,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",10.104,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,133,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02476""}",3.814,3,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,134,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",13.1968,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,135,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",12.5257,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,136,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02811""}",3.3178,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,137,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.7425,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,138,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.492,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,139,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01444""}",6.2843,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,140,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.1745,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,141,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",3.5052,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,142,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.8216,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,143,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.3434,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,144,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03095""}",5.6389,3,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,145,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00743""}",5.2974,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,146,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03438""}",5.9391,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,147,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",13.4072,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,148,Q2_Supplier,Varied,"{""supplierID"": ""S056""}",8.6747,50,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,149,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.4731,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,150,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.0098,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,151,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",12.3365,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,152,Q2_Supplier,Varied,"{""supplierID"": ""S069""}",9.9475,67,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,153,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.8364,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,154,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.2778,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,155,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.2887,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,156,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.683,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,157,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",13.5454,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,158,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.724,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,159,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.7659,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,160,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.5146,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,161,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.2675,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,162,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02607""}",7.1511,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,163,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.8747,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,164,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",12.0918,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,165,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",8.5432,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,166,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",7.0719,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,167,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.2907,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,168,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00628""}",6.0513,3,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,169,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.9524,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,170,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01431""}",6.2851,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,171,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.482,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,172,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01661""}",5.8579,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,173,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.1709,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,174,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",10.087,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,175,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.9247,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,176,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02044""}",6.9454,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,177,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",13.483,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,178,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",7.3659,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,179,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.1638,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,180,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",11.9797,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,181,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03358""}",6.4534,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,182,Q2_Supplier,Varied,"{""supplierID"": ""S052""}",7.7058,49,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,183,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",4.618,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,184,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.5636,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,185,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",13.532,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,186,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",12.2318,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,187,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",6.6197,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,188,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",6.1059,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,189,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.6345,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,190,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00281""}",6.4036,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,191,Q2_Supplier,Varied,"{""supplierID"": ""S081""}",9.4881,63,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,192,Q2_Supplier,Varied,"{""supplierID"": ""S055""}",9.646,55,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,193,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",4.4338,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,194,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03194""}",6.353,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,195,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",10.9699,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,196,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01444""}",4.8034,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,197,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",10.8252,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,198,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01958""}",4.3275,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,199,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.3101,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,200,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.4001,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,201,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.5537,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,202,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.0412,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,203,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",7.6656,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,204,Q2_Supplier,Varied,"{""supplierID"": ""S083""}",10.3817,55,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,205,Q2_Supplier,Varied,"{""supplierID"": ""S003""}",10.2391,45,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,206,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",7.2633,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,207,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",8.1939,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,208,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",2.3162,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,209,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03870""}",1.9317,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,210,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",7.481,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,211,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03208""}",5.9058,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,212,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.8503,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,213,Q2_Supplier,Varied,"{""supplierID"": ""S040""}",9.0571,52,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,214,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",9.9046,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,215,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",8.5789,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,216,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",6.4725,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,217,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",7.4877,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,218,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",3.0801,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,219,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",2.783,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,220,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",2.179,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,221,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00457""}",1.7639,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,222,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",12.1818,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,223,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01420""}",7.4378,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,224,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",14.4787,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,225,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",13.2237,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,226,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.8391,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,227,Q2_Supplier,Varied,"{""supplierID"": ""S043""}",11.5364,45,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,228,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",8.1302,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,229,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",15.6908,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,230,Q6_Stock_Transactions,Varied,"{""productID"": ""TP04378""}",7.5187,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,231,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.7997,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,232,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03382""}",4.6854,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,233,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",15.1709,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,234,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.7377,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,235,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.6877,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,236,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",7.2483,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,237,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",14.0633,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,238,Q2_Supplier,Varied,"{""supplierID"": ""S048""}",13.1181,60,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,239,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.8292,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,240,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",7.4522,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,241,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",8.3663,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,242,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",11.5905,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,243,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",5.5696,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,244,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",4.7466,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,245,Q2_Supplier,Varied,"{""supplierID"": ""S075""}",10.3038,35,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,246,Q6_Stock_Transactions,Varied,"{""productID"": ""TP04809""}",3.9621,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,247,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",11.9352,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,248,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.3249,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,249,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",8.976,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,250,Q2_Supplier,Varied,"{""supplierID"": ""S022""}",7.0547,52,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,251,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02062""}",2.1845,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,252,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03688""}",2.0315,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,253,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.8163,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,254,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",3.3698,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,255,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",6.0558,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,256,Q2_Supplier,Varied,"{""supplierID"": ""S060""}",4.7984,41,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,257,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02783""}",3.3586,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,258,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.1371,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,259,Q2_Supplier,Varied,"{""supplierID"": ""S022""}",8.6202,52,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,260,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",4.6607,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,261,Q6_Stock_Transactions,Varied,"{""productID"": ""TP02524""}",3.9,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,262,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.0997,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,263,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.7517,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,264,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.9364,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,265,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",8.5029,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,266,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.1216,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,267,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.695,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,268,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.9161,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,269,Q6_Stock_Transactions,Varied,"{""productID"": ""TP01924""}",5.4409,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,270,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.919,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,271,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.781,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,272,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",6.4889,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,273,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.8781,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,274,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",10.75,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,275,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.0169,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,276,Q6_Stock_Transactions,Varied,"{""productID"": ""TP03881""}",5.7855,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,277,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.2896,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,278,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.5427,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,279,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",4.8696,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,280,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.3617,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,281,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.8278,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,282,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.2477,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,283,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.745,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,284,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",11.9296,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,285,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.3723,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,286,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.7677,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,287,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 15}}",13.4476,805,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,288,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",5.9694,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,289,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",8.638,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,290,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",13.4995,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,291,Q6_Stock_Transactions,Fixed,"{""productID"": ""TP01137""}",6.2415,2,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,292,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",9.1178,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,293,Q6_Stock_Transactions,Varied,"{""productID"": ""TP04590""}",6.03,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,294,Q6_Stock_Transactions,Varied,"{""productID"": ""TP00930""}",5.9434,1,3000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,295,Q3_Low_Stock,Varied,"{""quantity"": {""$lte"": 5}}",14.7273,307,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,296,Q2_Supplier,Varied,"{""supplierID"": ""S044""}",11.1146,40,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,297,Q2_Supplier,Varied,"{""supplierID"": ""S092""}",9.6372,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,298,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.482,536,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,299,Q2_Supplier,Fixed,"{""supplierID"": ""S042""}",9.169,51,5000,0,COLLSCAN
+baseline,1,W3_Inventory_Focused,300,Q3_Low_Stock,Fixed,"{""quantity"": {""$lte"": 10}}",10.443,536,5000,0,COLLSCAN
