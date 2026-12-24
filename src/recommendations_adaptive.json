@@ -1,0 +1,62 @@
+{
+  "W1_Product_Focused": [
+    {
+      "collection": "Products",
+      "fields": [
+        "category"
+      ],
+      "type": "single",
+      "order": "equality",
+      "frequency": 104
+    },
+    {
+      "collection": "Products",
+      "fields": [
+        "supplierID"
+      ],
+      "type": "single",
+      "order": "equality",
+      "frequency": 76
+    }
+  ],
+  "W2_Sales_Focused": [
+    {
+      "collection": "Sales",
+      "fields": [
+        "customerID"
+      ],
+      "type": "single",
+      "order": "equality",
+      "frequency": 150
+    },
+    {
+      "collection": "Products",
+      "fields": [
+        "category"
+      ],
+      "type": "single",
+      "order": "equality",
+      "frequency": 76
+    }
+  ],
+  "W3_Inventory_Focused": [
+    {
+      "collection": "Products",
+      "fields": [
+        "quantity"
+      ],
+      "type": "single",
+      "order": "range",
+      "frequency": 120
+    },
+    {
+      "collection": "StockTransactions",
+      "fields": [
+        "productID"
+      ],
+      "type": "single",
+      "order": "equality",
+      "frequency": 106
+    }
+  ]
+}

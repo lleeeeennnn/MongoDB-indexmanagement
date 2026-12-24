@@ -1,0 +1,56 @@
+[
+  {
+    "collection": "Products",
+    "fields": [
+      "quantity"
+    ],
+    "type": "single",
+    "order": "range",
+    "frequency": 194
+  },
+  {
+    "collection": "Products",
+    "fields": [
+      "category"
+    ],
+    "type": "single",
+    "order": "equality",
+    "frequency": 180
+  },
+  {
+    "collection": "Products",
+    "fields": [
+      "supplierID"
+    ],
+    "type": "single",
+    "order": "equality",
+    "frequency": 150
+  },
+  {
+    "collection": "Sales",
+    "fields": [
+      "customerID"
+    ],
+    "type": "single",
+    "order": "equality",
+    "frequency": 150
+  },
+  {
+    "collection": "Products",
+    "fields": [
+      "productID"
+    ],
+    "type": "single",
+    "order": "equality",
+    "frequency": 120
+  },
+  {
+    "collection": "StockTransactions",
+    "fields": [
+      "productID"
+    ],
+    "type": "single",
+    "order": "equality",
+    "frequency": 106
+  }
+]

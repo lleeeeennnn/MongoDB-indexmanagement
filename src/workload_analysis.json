@@ -1,0 +1,103 @@
+{
+  "total_operations": 900,
+  "workload_query_counts": {
+    "W1_Product_Focused": {
+      "Q2_Supplier": 76,
+      "Q4_Product_ID": 46,
+      "Q3_Low_Stock": 74,
+      "Q1_Category": 104
+    },
+    "W2_Sales_Focused": {
+      "Q1_Category": 76,
+      "Q5_Customer_Sales": 150,
+      "Q4_Product_ID": 74
+    },
+    "W3_Inventory_Focused": {
+      "Q2_Supplier": 74,
+      "Q3_Low_Stock": 120,
+      "Q6_Stock_Transactions": 106
+    }
+  },
+  "query_counts": {
+    "Q2_Supplier": 150,
+    "Q4_Product_ID": 120,
+    "Q3_Low_Stock": 194,
+    "Q1_Category": 180,
+    "Q5_Customer_Sales": 150,
+    "Q6_Stock_Transactions": 106
+  },
+  "field_access": {
+    "Products.supplierID": {
+      "equality": 150,
+      "range": 0
+    },
+    "Products.productID": {
+      "equality": 120,
+      "range": 0
+    },
+    "Products.quantity": {
+      "equality": 0,
+      "range": 194
+    },
+    "Products.category": {
+      "equality": 180,
+      "range": 0
+    },
+    "Sales.customerID": {
+      "equality": 150,
+      "range": 0
+    },
+    "StockTransactions.productID": {
+      "equality": 106,
+      "range": 0
+    }
+  },
+  "field_access_by_workload": {
+    "W1_Product_Focused": {
+      "Products.supplierID": {
+        "equality": 76,
+        "range": 0
+      },
+      "Products.productID": {
+        "equality": 46,
+        "range": 0
+      },
+      "Products.quantity": {
+        "equality": 0,
+        "range": 74
+      },
+      "Products.category": {
+        "equality": 104,
+        "range": 0
+      }
+    },
+    "W2_Sales_Focused": {
+      "Products.category": {
+        "equality": 76,
+        "range": 0
+      },
+      "Sales.customerID": {
+        "equality": 150,
+        "range": 0
+      },
+      "Products.productID": {
+        "equality": 74,
+        "range": 0
+      }
+    },
+    "W3_Inventory_Focused": {
+      "Products.supplierID": {
+        "equality": 74,
+        "range": 0
+      },
+      "Products.quantity": {
+        "equality": 0,
+        "range": 120
+      },
+      "StockTransactions.productID": {
+        "equality": 106,
+        "range": 0
+      }
+    }
+  }
+}
