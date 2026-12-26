@@ -1,0 +1,4 @@
+Mode,Workload,Operations,Indexes Used,Average Latency (ms),Median Latency (ms),P95 Latency (ms),Throughput (ops/sec),Average Documents Examined,Average Keys Examined
+adaptive,W1_Product_Focused,300,"Products.category, Products.supplierID",3.7629,3.6598,6.6308,265.7537,2231.43,231.43
+adaptive,W2_Sales_Focused,300,"Sales.customerID, Products.category",2.5269,2.1869,6.0502,395.7483,1395.05,161.72
+adaptive,W3_Inventory_Focused,300,"Products.quantity, StockTransactions.productID",2.9582,2.9828,5.9395,338.0394,1440.7,207.37
