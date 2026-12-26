@@ -8,6 +8,7 @@ The evaluation compares two configurations:
 
 - **Baseline:** MongoDB collections using only the default `_id` indexes, without additional secondary indexes.
 - **Static Indexing:** MongoDB collections using predefined secondary indexes to improve query performance.
+- **Adaptive Indexing:** MongoDB collections using workload-based Top-2 recommended indexes for each workload.
 
 The experiments establish a performance baseline for evaluating the adaptive index management approach.
 
@@ -111,6 +112,18 @@ The static secondary indexes occupied a total of 335,872 bytes (approximately 32
 
 The storage measurements are documented alongside the write benchmark results.
 
+### 7.5 Adaptive Indexing Results
+
+Adaptive indexing used only two recommended indexes per workload instead of six.
+
+| Workload | Indexes Used | Average Latency (ms) | Throughput (ops/s) | Avg Documents Examined |
+|---|---|---:|---:|---:|
+| W1 Product-Focused | Products.category, Products.supplierID | 3.7629 | 265.75 | 2231.43 |
+| W2 Sales-Focused | Sales.customerID, Products.category | 2.5269 | 395.75 | 1395.05 |
+| W3 Inventory-Focused | Products.quantity, StockTransactions.productID | 2.9582 | 338.04 | 1440.70 |
+
+The adaptive results are stored in `Results/Adaptive_Results/`.
+
 ## 8. Folder Structure
 
 ```text
@@ -131,6 +144,7 @@ Performance_Evaluation/
     ├── Read_Benchmark_Results/
     ├── Write_Benchmark_Results/
     ├── Storage_Results/
+    ├── Adaptive_Results/
     └── Explain_Plan_Evidence/
         └── Explain_Plan_Evidence.xlsx
 ```
@@ -145,6 +159,7 @@ Performance_Evaluation/
 | Write_Benchmark_Results | Insert and update benchmark results from six runs |
 | Storage_Results | Separate storage evidence, where available |
 | Explain_Plan_Evidence | Excel evidence comparing query execution plans |
+| Adaptive_Results | Adaptive Top-2 index benchmark results and details |
 
 ## 10. Notes
 
@@ -152,4 +167,4 @@ Performance_Evaluation/
 - The original workload plan was reused across the read benchmark configurations.
 - The write experiments used temporary test collections to avoid modifying the original collections.
 - The storage comparison focuses on secondary-index storage. The default `_id` indexes are excluded from the reported 335,872-byte secondary-index total.
-- Adaptive index recommendation experiments are not included in this results set and will be documented after implementation and testing.
+- Adaptive index recommendation experiments use two workload-specific recommended indexes per workload. Results are stored in 'Results/Adaptive_Results/' and summarized in Section 7.5.
